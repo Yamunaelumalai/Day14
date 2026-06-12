@@ -1,0 +1,27 @@
+import java.util.function.*;
+
+public class Main {
+    public static void main(String[] args) {
+
+        Predicate<Integer> isEven = n -> n % 2 == 0;
+
+        Function<String, String> upperCase =
+                str -> str.toUpperCase();
+
+        Consumer<String> print =
+                msg -> System.out.println(msg);
+
+        Supplier<Integer> random =
+                () -> (int)(Math.random() * 100);
+
+        System.out.println("Is 10 Even? " + isEven.test(10));
+
+        System.out.println(
+                upperCase.apply("java programming"));
+
+        print.accept("Welcome to Java");
+
+        System.out.println(
+                "Generated Value: " + random.get());
+    }
+}

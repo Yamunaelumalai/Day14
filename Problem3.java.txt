@@ -1,0 +1,10 @@
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+        List<Integer> list = Arrays.asList(15, 25, 5, 45, 10);
+
+        System.out.println("Minimum: " + Collections.min(list));
+        System.out.println("Maximum: " + Collections.max(list));
+    }
+}

@@ -1,0 +1,17 @@
+@FunctionalInterface
+interface Message {
+    void display();
+}
+
+public class Main {
+    public static void main(String[] args) {
+
+        Message msg = new Message() {
+            public void display() {
+                System.out.println("Hello from Anonymous Class");
+            }
+        };
+
+        msg.display();
+    }
+}

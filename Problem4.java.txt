@@ -1,0 +1,33 @@
+import java.util.*;
+
+class Student implements Comparable<Student> {
+    int rollNo;
+    String name;
+
+    Student(int rollNo, String name) {
+        this.rollNo = rollNo;
+        this.name = name;
+    }
+
+    public int compareTo(Student s) {
+        return this.rollNo - s.rollNo;
+    }
+
+    public String toString() {
+        return rollNo + " " + name;
+    }
+}
+
+public class Main {
+    public static void main(String[] args) {
+        List<Student> students = new ArrayList<>();
+
+        students.add(new Student(103, "Ram"));
+        students.add(new Student(101, "Kumar"));
+        students.add(new Student(102, "Hari"));
+
+        Collections.sort(students);
+
+        System.out.println(students);
+    }
+}
